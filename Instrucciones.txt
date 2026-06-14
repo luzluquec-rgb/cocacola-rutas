@@ -1,0 +1,25 @@
+========================================================================
+             INSTRUCCIONES DE INICIO - COCA-COLA RUTAS
+========================================================================
+
+Para ejecutar la aplicación correctamente en cualquier computadora, sigue estos sencillos pasos:
+
+1. EJECUCIÓN DEL PROGRAMA:
+   - Haz doble clic sobre el archivo "IniciarApp.exe".
+
+2. AVISO DE WINDOWS SMARTSCREEN (Solo la primera vez):
+   Como el programa es una aplicación académica recién compilada y no cuenta con una firma digital comprada (que es normal en proyectos de clase), Windows mostrará una pantalla azul de protección.
+   
+   Para abrirlo:
+   a. Haz clic en el enlace que dice "Más información" (ubicado debajo del texto explicativo).
+   b. Aparecerá un nuevo botón en la esquina inferior derecha que dice "Ejecutar de todas formas". Haz clic en él.
+   
+   *Nota: Este aviso solo aparece la primera vez que se abre el archivo en esa computadora. En las siguientes ejecuciones se abrirá directamente sin avisos.*
+
+3. USO DE LA APLICACIÓN:
+   - Al ejecutar el archivo, se abrirá una ventana de comandos negra y automáticamente se abrirá tu navegador web con todo el Dashboard de Coca-Cola cargado con datos.
+   - Para cerrar la aplicación y apagar el servidor, simplemente cierra la ventana de comandos negra.
+
+========================================================================
+¡Gracias por usar el sistema de Planificación de Rutas!
+========================================================================
